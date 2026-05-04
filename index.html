@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Umma Shalma Shamima — Web Designer</title>
+  <meta name="description" content="Portfolio of Umma Shalma Shamima — Web Designer & Front-End Developer from Bangladesh." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+
+<!-- CURSOR -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <a class="nav-logo" href="#hero">
+    <img src="assets/img/logo.png" alt="Shamima" style="width:180px;margin-right:0.4rem" />
+  </a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#hero">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#portfolio">Portfolio</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a class="nav-cta" href="#contact">Hire Me</a>
+  <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="grid-bg"></div>
+  <div class="hero-bg-orb orb1"></div>
+  <div class="hero-bg-orb orb2"></div>
+  <div class="hero-bg-orb orb3"></div>
+  <div class="hero-grid">
+    <div class="hero-left">
+      <div class="hero-kicker">✦ Web Designer & Developer</div>
+      <h1 class="hero-title">
+        <span class="name-line">Hi, I'm</span>
+        <span class="name-line gradient-text">Umma Shalma</span>
+        <span class="name-line">
+          <span class="typing-wrap" id="typingEl"></span>
+        </span>
+      </h1>
+      <p class="hero-desc">
+        A passionate Web Designer from Dhaka, Bangladesh — crafting modern, responsive, and visually stunning websites with clean code and smooth interactions.
+      </p>
+      <div class="hero-btns">
+        <a class="btn-primary-glow" href="#portfolio">View My Work</a>
+        <a class="btn-outline-glow" href="#contact">Let's Talk</a>
+      </div>
+      <div class="hero-socials">
+        <a class="social-icon" href="https://www.facebook.com/meghlaakash.meghla.9237" target="_blank" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+        <a class="social-icon" href="https://www.instagram.com/ummeysalmashamima" target="_blank" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+        <a class="social-icon" href="#" target="_blank" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        <a class="social-icon" href="#" target="_blank" aria-label="GitHub"><i class="bi bi-github"></i></a>
+        <a class="social-icon" href="#" target="_blank" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <div class="stat-num" data-count="15">0</div>
+          <div class="stat-label">Projects Done</div>
+        </div>
+        <div>
+          <div class="stat-num" data-count="5">0</div>
+          <div class="stat-label">Technologies</div>
+        </div>
+        <div>
+          <div class="stat-num">100<span style="font-size:1.2rem">%</span></div>
+          <div class="stat-label">Responsive</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- HERO CARD -->
+    <div class="hero-visual">
+      <div class="floating-chip chip1">
+        <i class="bi bi-code-slash" style="color:var(--accent2)"></i> Web Designer
+      </div>
+      <div class="profile-card">
+        <div style="text-align:center">
+          <div class="profile-avatar">
+            <div class="profile-avatar-placeholder">U</div>
+          </div>
+          <div class="available-badge">Available for Work</div>
+          <div class="profile-name">Umma Shalma Shamima</div>
+          <div class="profile-role">BSc CSE Student · Web Designer</div>
+        </div>
+        <div class="profile-tags">
+          <span class="ptag">HTML/CSS</span>
+          <span class="ptag">JavaScript</span>
+          <span class="ptag">Bootstrap</span>
+          <span class="ptag">PHP</span>
+          <span class="ptag">MySQL</span>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:0.6rem">
+          <div style="display:flex;justify-content:space-between;font-size:0.82rem">
+            <span style="color:var(--muted)">University</span>
+            <span style="font-weight:600;font-size:0.8rem">BUBT, Dhaka</span>
+          </div>
+          <div style="display:flex;justify-content:space-between;font-size:0.82rem">
+            <span style="color:var(--muted)">Diploma</span>
+            <span style="font-weight:600;font-size:0.8rem">Dinajpur Polytechnic</span>
+          </div>
+          <div style="display:flex;justify-content:space-between;font-size:0.82rem">
+            <span style="color:var(--muted)">Location</span>
+            <span style="font-weight:600;font-size:0.8rem">Bangladesh 🇧🇩</span>
+          </div>
+        </div>
+      </div>
+      <div class="floating-chip chip2">
+        <i class="bi bi-star-fill" style="color:var(--gold)"></i> Open to Freelance
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-inner">
+    <div class="about-grid">
+      <div class="about-image-wrap reveal-left">
+        <div class="about-decoration"></div>
+        <div class="about-img-frame">
+          <div class="about-img-placeholder">👩‍💻</div>
+        </div>
+        <div class="edu-card">
+          <div class="label">Currently Studying</div>
+          <div class="value">BSc in CSE — BUBT</div>
+        </div>
+      </div>
+      <div class="about-content reveal-right">
+        <div class="section-tag">About Me</div>
+        <h2 class="section-title">Passionate about design & code</h2>
+        <p class="about-bio">
+          I'm <strong style="color:var(--text)">Umma Shalma Shamima</strong>, a web designer and front-end developer from Bangladesh. I completed my Diploma from <strong style="color:var(--accent2)">Dinajpur Polytechnic Institute</strong> (Porci) and I'm currently pursuing my <strong style="color:var(--accent2)">BSc in Computer Science & Engineering</strong> at Bangladesh University of Business and Technology (BUBT), Dhaka.
+        </p>
+        <p class="about-bio" style="margin-top:0.8rem">
+          I love turning ideas into beautiful, functional web experiences. My goal is to create websites that not only look stunning but perform flawlessly on all devices. I enjoy the blend of creativity and logic that web design demands.
+        </p>
+        <div class="info-grid" style="margin-top:1.5rem">
+          <div class="info-item">
+            <div class="label">🎓 Degree</div>
+            <div class="value">BSc in CSE (Running)</div>
+          </div>
+          <div class="info-item">
+            <div class="label">🏛️ University</div>
+            <div class="value">BUBT, Dhaka</div>
+          </div>
+          <div class="info-item">
+            <div class="label">📜 Diploma</div>
+            <div class="value">Porci — Dinajpur Poly.</div>
+          </div>
+          <div class="info-item">
+            <div class="label">📍 Location</div>
+            <div class="value">Dhaka, Bangladesh</div>
+          </div>
+          <div class="info-item">
+            <div class="label">💼 Status</div>
+            <div class="value" style="color:#10b981">✓ Open to Hire</div>
+          </div>
+          <div class="info-item">
+            <div class="label">🌐 Languages</div>
+            <div class="value">Bengali, English</div>
+          </div>
+        </div>
+        <a class="btn-primary-glow" href="#contact" style="display:inline-block;margin-top:0.5rem">Get In Touch →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="section-inner">
+    <div class="skills-header reveal">
+      <div class="section-tag" style="justify-content:center">My Expertise</div>
+      <h2 class="section-title">Skills & Technologies</h2>
+      <p class="section-desc" style="margin:0 auto;text-align:center">Technologies I work with to build modern, responsive, and functional web solutions.</p>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-card reveal">
+        <div class="skill-icon" style="background:rgba(229,77,46,0.15)">🌐</div>
+        <div class="skill-name">HTML5</div>
+        <div class="skill-desc">Semantic markup, accessibility best practices, and clean document structure.</div>
+        <div class="skill-bar-wrap"><div class="skill-bar" data-width="95"></div></div>
+        <div class="skill-percent">95%</div>
+      </div>
+      <div class="skill-card reveal" style="transition-delay:0.1s">
+        <div class="skill-icon" style="background:rgba(38,77,228,0.15)">🎨</div>
+        <div class="skill-name">CSS3</div>
+        <div class="skill-desc">Flexbox, Grid, animations, transitions, and modern responsive design.</div>
+        <div class="skill-bar-wrap"><div class="skill-bar" data-width="90"></div></div>
+        <div class="skill-percent">90%</div>
+      </div>
+      <div class="skill-card reveal" style="transition-delay:0.2s">
+        <div class="skill-icon" style="background:rgba(247,185,43,0.15)">⚡</div>
+        <div class="skill-name">JavaScript</div>
+        <div class="skill-desc">DOM manipulation, events, ES6+, and interactive UI development.</div>
+        <div class="skill-bar-wrap"><div class="skill-bar" data-width="75"></div></div>
+        <div class="skill-percent">75%</div>
+      </div>
+      <div class="skill-card reveal" style="transition-delay:0.3s">
+        <div class="skill-icon" style="background:rgba(121,82,179,0.15)">🅱️</div>
+        <div class="skill-name">Bootstrap 5</div>
+        <div class="skill-desc">Responsive grid systems, components, and utility-first rapid prototyping.</div>
+        <div class="skill-bar-wrap"><div class="skill-bar" data-width="92"></div></div>
+        <div class="skill-percent">92%</div>
+      </div>
+      <div class="skill-card reveal" style="transition-delay:0.4s">
+        <div class="skill-icon" style="background:rgba(119,123,179,0.15)">🐘</div>
+        <div class="skill-name">PHP</div>
+        <div class="skill-desc">Server-side scripting, form handling, and dynamic web page development.</div>
+        <div class="skill-bar-wrap"><div class="skill-bar" data-width="70"></div></div>
+        <div class="skill-percent">70%</div>
+      </div>
+      <div class="skill-card reveal" style="transition-delay:0.5s">
+        <div class="skill-icon" style="background:rgba(0,117,143,0.15)">🗄️</div>
+        <div class="skill-name">MySQL</div>
+        <div class="skill-desc">Database design, SQL queries, CRUD operations, and data management.</div>
+        <div class="skill-bar-wrap"><div class="skill-bar" data-width="68"></div></div>
+        <div class="skill-percent">68%</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="section-inner">
+    <div class="services-layout">
+      <div class="reveal-left">
+        <div class="section-tag">What I Do</div>
+        <h2 class="section-title">Services I Offer</h2>
+        <p class="section-desc">Providing end-to-end web design and development solutions tailored to your needs.</p>
+        <div class="service-list">
+          <div class="service-item">
+            <div class="service-ico"><i class="bi bi-layout-text-window-reverse"></i></div>
+            <div class="service-text">
+              <div class="s-title">Responsive Web Design</div>
+              <div class="s-desc">Beautiful, mobile-first websites that look perfect on every screen size and device.</div>
+            </div>
+          </div>
+          <div class="service-item">
+            <div class="service-ico"><i class="bi bi-code-slash"></i></div>
+            <div class="service-text">
+              <div class="s-title">Front-End Development</div>
+              <div class="s-desc">Clean, maintainable HTML, CSS, and JavaScript code with smooth animations.</div>
+            </div>
+          </div>
+          <div class="service-item">
+            <div class="service-ico"><i class="bi bi-bootstrap"></i></div>
+            <div class="service-text">
+              <div class="s-title">Bootstrap UI Development</div>
+              <div class="s-desc">Rapid, pixel-perfect interfaces using Bootstrap 5 components and grid system.</div>
+            </div>
+          </div>
+          <div class="service-item">
+            <div class="service-ico"><i class="bi bi-database"></i></div>
+            <div class="service-text">
+              <div class="s-title">PHP & MySQL Web Apps</div>
+              <div class="s-desc">Dynamic websites with backend logic, database integration, and CRUD functionality.</div>
+            </div>
+          </div>
+          <div class="service-item">
+            <div class="service-ico"><i class="bi bi-palette2"></i></div>
+            <div class="service-text">
+              <div class="s-title">UI/UX Design</div>
+              <div class="s-desc">User-centered design with a strong focus on visual hierarchy and usability.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="services-visual reveal-right">
+        <div class="services-showcase">
+          <div class="showcase-dots">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="code-lines">
+            <span class="cl"><span class="c-muted">/* Shamima's Design System */</span></span>
+            <span class="cl"><span class="c-purple">:root</span> {</span>
+            <span class="cl">&nbsp;&nbsp;<span class="c-cyan">--primary</span>: <span class="c-yellow">#7c3aed</span>;</span>
+            <span class="cl">&nbsp;&nbsp;<span class="c-cyan">--font</span>: <span class="c-green">'Syne'</span>;</span>
+            <span class="cl">}</span>
+            <span class="cl">&nbsp;</span>
+            <span class="cl"><span class="c-purple">.hero</span> {</span>
+            <span class="cl">&nbsp;&nbsp;<span class="c-cyan">display</span>: <span class="c-yellow">flex</span>;</span>
+            <span class="cl">&nbsp;&nbsp;<span class="c-cyan">animation</span>: <span class="c-green">fadeUp</span> <span class="c-yellow">0.7s</span>;</span>
+            <span class="cl">}</span>
+            <span class="cl">&nbsp;</span>
+            <span class="cl"><span class="c-muted">// Typing animation</span></span>
+            <span class="cl"><span class="c-purple">const</span> <span class="c-white">phrases</span> = [</span>
+            <span class="cl">&nbsp;&nbsp;<span class="c-green">"Web Designer"</span>,</span>
+            <span class="cl">&nbsp;&nbsp;<span class="c-green">"UI Developer"</span><span class="typing-cursor">|</span></span>
+            <span class="cl">];</span>
+          </div>
+        </div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1rem">
+          <div style="background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:1.3rem;text-align:center">
+            <div style="font-size:1.8rem;font-family:Syne,sans-serif;font-weight:800;background:linear-gradient(135deg,var(--accent2),var(--accent3));-webkit-background-clip:text;-webkit-text-fill-color:transparent">15+</div>
+            <div style="font-size:0.78rem;color:var(--muted);margin-top:3px">Projects</div>
+          </div>
+          <div style="background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:1.3rem;text-align:center">
+            <div style="font-size:1.8rem;font-family:Syne,sans-serif;font-weight:800;background:linear-gradient(135deg,var(--accent2),var(--accent3));-webkit-background-clip:text;-webkit-text-fill-color:transparent">5+</div>
+            <div style="font-size:0.78rem;color:var(--muted);margin-top:3px">Technologies</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio">
+  <div class="section-inner">
+    <div class="portfolio-header reveal">
+      <div class="section-tag" style="justify-content:center">My Work</div>
+      <h2 class="section-title">Recent Projects</h2>
+      <p class="section-desc" style="margin:0 auto;text-align:center">A showcase of websites and web apps I've designed and developed.</p>
+    </div>
+    <div class="filter-btns">
+      <button class="filter-btn active">All</button>
+      <button class="filter-btn">HTML/CSS</button>
+      <button class="filter-btn">Bootstrap</button>
+      <button class="filter-btn">PHP & MySQL</button>
+    </div>
+    <div class="projects-grid">
+      <div class="project-card reveal">
+        <div class="project-img">
+          <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?w=800&auto=format&fit=crop" alt="Restaurant Website" />
+          <div class="project-overlay">
+            <a class="overlay-btn" href="#">Live Demo</a>
+            <a class="overlay-btn outline" href="#">GitHub</a>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-tags"><span class="project-tag">HTML/CSS</span><span class="project-tag">Bootstrap</span></div>
+          <div class="project-name">Restaurant Website</div>
+          <div class="project-desc">A modern restaurant landing page with menu, reservation form, and responsive layout.</div>
+        </div>
+      </div>
+      <div class="project-card reveal" style="transition-delay:0.1s">
+        <div class="project-img">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&auto=format&fit=crop" alt="E-Commerce Store" />
+          <div class="project-overlay">
+            <a class="overlay-btn" href="#">Live Demo</a>
+            <a class="overlay-btn outline" href="#">GitHub</a>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-tags"><span class="project-tag">PHP</span><span class="project-tag">MySQL</span><span class="project-tag">Bootstrap</span></div>
+          <div class="project-name">E-Commerce Store</div>
+          <div class="project-desc">Full-stack shopping site with product listings, cart, and admin panel using PHP & MySQL.</div>
+        </div>
+      </div>
+      <div class="project-card reveal" style="transition-delay:0.2s">
+        <div class="project-img">
+          <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=800&auto=format&fit=crop" alt="Portfolio Website" />
+          <div class="project-overlay">
+            <a class="overlay-btn" href="#">Live Demo</a>
+            <a class="overlay-btn outline" href="#">GitHub</a>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-tags"><span class="project-tag">HTML/CSS</span><span class="project-tag">JavaScript</span></div>
+          <div class="project-name">Personal Portfolio</div>
+          <div class="project-desc">Animated, responsive portfolio site with smooth scroll and custom animations.</div>
+        </div>
+      </div>
+      <div class="project-card reveal" style="transition-delay:0.3s">
+        <div class="project-img">
+          <img src="https://images.unsplash.com/photo-1434494878577-86c23bcb06b9?w=800&auto=format&fit=crop" alt="Student Management" />
+          <div class="project-overlay">
+            <a class="overlay-btn" href="#">Live Demo</a>
+            <a class="overlay-btn outline" href="#">GitHub</a>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-tags"><span class="project-tag">PHP</span><span class="project-tag">MySQL</span></div>
+          <div class="project-name">Student Management System</div>
+          <div class="project-desc">Academic project for managing student records, attendance, and results with PHP backend.</div>
+        </div>
+      </div>
+      <div class="project-card reveal" style="transition-delay:0.4s">
+        <div class="project-img">
+          <img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?w=800&auto=format&fit=crop" alt="Agency Landing Page" />
+          <div class="project-overlay">
+            <a class="overlay-btn" href="#">Live Demo</a>
+            <a class="overlay-btn outline" href="#">GitHub</a>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-tags"><span class="project-tag">Bootstrap</span><span class="project-tag">JavaScript</span></div>
+          <div class="project-name">Agency Landing Page</div>
+          <div class="project-desc">Creative agency website with hero animations, service cards, and contact form.</div>
+        </div>
+      </div>
+      <div class="project-card reveal" style="transition-delay:0.5s">
+        <div class="project-img">
+          <img src="https://images.unsplash.com/photo-1555421689-491a97ff2040?w=800&auto=format&fit=crop" alt="Blog Platform" />
+          <div class="project-overlay">
+            <a class="overlay-btn" href="#">Live Demo</a>
+            <a class="overlay-btn outline" href="#">GitHub</a>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-tags"><span class="project-tag">PHP</span><span class="project-tag">MySQL</span><span class="project-tag">CSS</span></div>
+          <div class="project-name">Blog Platform</div>
+          <div class="project-desc">Dynamic blog with user authentication, post creation, comments, and admin dashboard.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-inner">
+    <div class="contact-grid">
+      <div class="reveal-left">
+        <div class="section-tag">Get In Touch</div>
+        <h2 class="section-title">Let's work together!</h2>
+        <p class="section-desc" style="margin-bottom:2.5rem">Have a project in mind? I'd love to hear about it. Send me a message and let's create something amazing.</p>
+        <div class="contact-item">
+          <div class="contact-ico"><i class="bi bi-envelope-fill"></i></div>
+          <div class="contact-detail">
+            <div class="c-label">Email</div>
+            <div class="c-value">shamima@email.com</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-ico"><i class="bi bi-telephone-fill"></i></div>
+          <div class="contact-detail">
+            <div class="c-label">Phone / WhatsApp</div>
+            <div class="c-value">+880 — (Add your number)</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-ico"><i class="bi bi-geo-alt-fill"></i></div>
+          <div class="contact-detail">
+            <div class="c-label">Location</div>
+            <div class="c-value">Dhaka, Bangladesh 🇧🇩</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-ico"><i class="bi bi-mortarboard-fill"></i></div>
+          <div class="contact-detail">
+            <div class="c-label">University</div>
+            <div class="c-value">BUBT — BSc CSE (Running)</div>
+          </div>
+        </div>
+        <div style="display:flex;gap:0.8rem;margin-top:2rem">
+          <a class="social-icon" href="#" target="_blank"><i class="bi bi-facebook"></i></a>
+          <a class="social-icon" href="#" target="_blank"><i class="bi bi-instagram"></i></a>
+          <a class="social-icon" href="#" target="_blank"><i class="bi bi-linkedin"></i></a>
+          <a class="social-icon" href="#" target="_blank"><i class="bi bi-github"></i></a>
+        </div>
+      </div>
+      <div class="contact-form-wrap reveal-right">
+        <h3 style="font-family:Syne,sans-serif;font-weight:700;margin-bottom:1.5rem">Send a Message</h3>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">Your Name</label>
+            <input class="form-control" type="text" placeholder="John Doe" />
+          </div>
+          <div class="form-group">
+            <label class="form-label">Email Address</label>
+            <input class="form-control" type="email" placeholder="you@example.com" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Subject</label>
+          <input class="form-control" type="text" placeholder="Project Inquiry" />
+        </div>
+        <div class="form-group">
+          <label class="form-label">Message</label>
+          <textarea class="form-control" placeholder="Tell me about your project..."></textarea>
+        </div>
+        <button class="btn-submit">Send Message <i class="bi bi-send-fill" style="margin-left:0.5rem"></i></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <a class="footer-logo" href="#hero">
+      <img src="assets/img/logo.png" alt="Shamima" style="width:160px;margin-right:0.4rem" />
+    </a>
+    <p class="footer-copy">© <span id="year"></span> Umma Shalma Shamima. Made with ❤️ in Bangladesh.</p>
+    <div class="footer-socials">
+      <a class="social-icon" href="https://www.facebook.com/meghlaakash.meghla.9237" style="width:36px;height:36px;font-size:0.9rem"><i class="bi bi-facebook"></i></a>
+      <a class="social-icon" href="https://www.instagram.com/ummeysalmashamima" style="width:36px;height:36px;font-size:0.9rem"><i class="bi bi-instagram"></i></a>
+      <a class="social-icon" href="#" style="width:36px;height:36px;font-size:0.9rem"><i class="bi bi-linkedin"></i></a>
+      <a class="social-icon" href="#" style="width:36px;height:36px;font-size:0.9rem"><i class="bi bi-github"></i></a>
+    </div>
+  </div>
+</footer>
+
+<button id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+  <i class="bi bi-arrow-up"></i>
+</button>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
